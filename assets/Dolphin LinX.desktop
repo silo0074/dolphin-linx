@@ -1,0 +1,18 @@
+[Desktop Entry]
+Categories=System;FileManager;
+Comment[en_US]=Custom built Dolphin file manager
+Comment=Custom built Dolphin file manager
+Exec=env XDG_DATA_DIRS="PREFIX_PLACEHOLDER/share:/usr/local/share:/usr/share" LD_LIBRARY_PATH="PREFIX_PLACEHOLDER/lib:PREFIX_PLACEHOLDER/lib64" QT_PLUGIN_PATH="PREFIX_PLACEHOLDER/lib/plugins:PREFIX_PLACEHOLDER/lib64/plugins"  QT_LOGGING_RULES="*.debug=false;kf.kio.core=false;kf.kiogui=false;kf.kio.core.dirlister=false;org.kde.dolphin.debug=true;kf.kio.workers.filenamesearch.debug=true;kf.kio.slaves.filenamesearch.debug=true;" "PREFIX_PLACEHOLDER/bin/dolphin" %u
+GenericName[en_US]=Dolphin LinX
+GenericName=Dolphin LinX
+Icon=dolphin-linx
+MimeType=inode/directory;
+Name[en_US]=Dolphin LinX
+Name=Dolphin LinX
+Path=
+StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=

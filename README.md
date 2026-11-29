@@ -136,7 +136,7 @@ LINX_PREFIX=/opt/linx ./dolphin-linx/src/build.sh
 
 ## Running LinX
 
-Use `run_dolphin.sh` so Dolphin loads the custom libraries, plugins, and data files from your LinX prefix rather than your system packages:
+The build script will create a desktop icon and one under system menu. The `run_dolphin.sh` can also be used. Both options set environment variables so Dolphin LinX loads the custom libraries, plugins, and data files from your LinX prefix rather than your system packages:
 
 ```bash
 ./dolphin-linx/src/run_dolphin.sh
@@ -146,6 +146,18 @@ If you installed to a custom `LINX_PREFIX`, pass the same variable when launchin
 
 ```bash
 LINX_PREFIX=/opt/linx ./dolphin-linx/src/run_dolphin.sh
+```
+
+## Uninstall
+
+Script uninstall.sh removes:
+- The installed prefix ($LINX_PREFIX, defaulting to `$HOME/.local/linx`)
+- The icon copies in both $PREFIX/share and ~/.local/share
+- The desktop entry in `~/.local/share/applications/` and desktop shortcut in `~/Desktop/` (or xdg-user-dir DESKTOP)
+- Optionally (only if you pass `--purge-src`) the cloned module repositories/build folders if run from the workspace.
+
+```bash
+./dolphin-linx/src/uninstall.sh
 ```
 
 ## Enable Debug Logging
