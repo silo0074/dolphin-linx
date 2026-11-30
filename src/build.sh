@@ -7,10 +7,10 @@ PREFIX="${LINX_PREFIX:-$HOME/.local/linx}"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 
-DESKTOP_FILE="Dolphin LinX.desktop"
+DESKTOP_FILE="org.kde.dolphin.linx.desktop"
 DESKTOP_TEMPLATE="$REPO_ROOT/assets/$DESKTOP_FILE"
 LOGO_SRC="$REPO_ROOT/logo.png"
-ICON_NAME="dolphin-linx"
+ICON_NAME="org.kde.dolphin.linx"
 ICON_REL_PATH="icons/hicolor/256x256/apps/${ICON_NAME}.png"
 
 # Order matters: core dependencies first, then dependent modules, then Dolphin
@@ -29,7 +29,8 @@ for repo in "${REPOS[@]}"; do
   if [[ ! -d "$repo" ]]; then
     git clone --branch main "https://github.com/$GITHUB_USER/$repo.git"
   else
-    git -C "$repo" pull --ff-only origin main
+    git -C "$repo" fetch origin main
+    git -C "$repo" reset --hard origin/main
   fi
 
   cmake -S "$repo" -B "$repo/build" -G Ninja \

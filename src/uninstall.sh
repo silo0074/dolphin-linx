@@ -2,8 +2,8 @@
 set -euo pipefail
 
 PREFIX="${LINX_PREFIX:-$HOME/.local/linx}"
-DESKTOP_FILE="Dolphin LinX.desktop"
-ICON_NAME="dolphin-linx"
+DESKTOP_FILE="org.kde.dolphin.linx.desktop"
+ICON_NAME="org.kde.dolphin.linx"
 ICON_REL_PATH="icons/hicolor/256x256/apps/${ICON_NAME}.png"
 
 APPS_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/applications"
