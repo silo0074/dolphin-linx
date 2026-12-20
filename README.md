@@ -180,3 +180,8 @@ LINX_DEBUG=1 ./dolphin-linx/src/run_dolphin.sh
  ```bash
  git log --author="Liviu Istrate" --format="%h %ad %s" --date=short
 ```
+
+To display commit title and body:
+```bash
+git log --author="Liviu Istrate" --format="---%n%h %ad %s%n%n%b" --date=short
+```
