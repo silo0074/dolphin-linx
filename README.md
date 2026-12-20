@@ -34,6 +34,12 @@ LinX expands Dolphin's search options to give fine-grained control over normal (
 * **Regular expression**
 * **Search hidden** files and folders
 * **Boolean Mode:** Combine terms using **AND** or **OR** logic
+* **Word and folder exclusion:** Exclude items from results using prefix modifiers:
+    * `-` excludes a word (e.g. `report -draft`).
+    * `-/` excludes a folder (e.g. `cat -/excluded_folder`).
+
+    To search for a literal hyphen (-), surround it in double quotes (e.g. `"-draft"`). 
+    If a folder name contains spaces, replace the spaces with underscores (_).
 
 **Deep Search:** Search inside **Archives**, **Documents**, and **Multimedia** files.
 
@@ -46,6 +52,7 @@ LinX expands Dolphin's search options to give fine-grained control over normal (
 * Added an option in Settings to toggle video sequence preview on/off.
 * Display audio/video duration (if column is enabled) even when a folder is not indexed by Baloo.
 * Make previews independent per view mode. For example previews can be on for Icons view but off for Details view.
+* Extend automatic search timeout from 500ms to 2000ms.
 
 **ffmpegthumbs**
 * Draws a progress line at the bottom of the sequence thumbnail to indicate the position in the video timeline.
