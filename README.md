@@ -58,17 +58,18 @@ Dolphin now has an `Organize Bookmarks` feature that can be accessed from Bookma
 * Extend automatic search timeout from 500ms to 2000ms.
 
 **ffmpegthumbs**
-* Draws a progress line at the bottom of the sequence thumbnail to indicate the position in the video timeline.
+* **Thumbnails**: Draws a progress line at the bottom of the sequence thumbnail to indicate the position in the video timeline.
 
 **Baloo Widgets**
-* Emit tagsModified signal after re-indexing so Dolphin can refresh tags:/ view when a tag is changed.
+* **Tags**: Emit tagsModified signal after re-indexing so Dolphin can refresh tags:/ view when a tag is changed.
 
 **KIO**
-* Selects proper thumbnailer to enable video preview sequence.
-* Fix unwanted search triggering when a search results tab is open and a file is changed anywhere on the system.
+* **Thumbnails**: Selects proper thumbnailer to enable video preview sequence.
+* **Search and dir lister**: Fix unwanted search triggering when a search results tab is open and a file is changed anywhere on the system.
+* **Trash**: Cache mount table and emptiness states to disk to avoid probing sleeping disks. When external disks are mounted, deleting a file will wake up ALL drives unrelated to file being deleted. This adds seconds of lag and also leads to unnecessary power consumption and wear of HDDs. Caching the mounted drives solves the issue while still preserving the mounting/unmounting detection.
 
 **KIO-Extras**
-* Implements advanced search options to match new Dolphin UI options. Makes use of rg (ripgrep) and rga (ripgrep-all).
+* **Search**: Implements advanced search options to match new Dolphin UI options. Makes use of rg (ripgrep) and rga (ripgrep-all).
 
 ## Building and Installing
 
