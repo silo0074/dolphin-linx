@@ -45,6 +45,9 @@ LinX expands Dolphin's search options to give fine-grained control over normal (
 
 ![LinX Search Filter Options](screenshots/Search_filter.png)
 
+### Bookmark Organizer
+Dolphin now has an `Organize Bookmarks` feature that can be accessed from Bookmarks menu. Bookmarks can be manually sorted by drag-and-drop or automatically by name, deleted or edited. There is also an Import/Export option used to backup the xml bookmark file. Folders can now be deleted, whereas in upstream Dolphin version they cannot.
+
 ### Other changes
 
 **Dolphin**

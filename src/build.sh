@@ -26,12 +26,25 @@ REPOS=(
 for repo in "${REPOS[@]}"; do
   target="$PWD"
 
+  echo ""
+  echo "========================================="
+  echo $target
+  echo ""
+
   if [[ ! -d "$repo" ]]; then
+    echo "=== Cloning repo"
+    echo ""
     git clone --branch main "https://github.com/$GITHUB_USER/$repo.git"
   else
+    echo "=== Updating local repo"
+    echo ""
     git -C "$repo" fetch origin main
     git -C "$repo" reset --hard origin/main
   fi
+
+  echo ""
+  echo "=== Compiling"
+  echo ""
 
   cmake -S "$repo" -B "$repo/build" -G Ninja \
     -DCMAKE_INSTALL_PREFIX="$PREFIX" \
